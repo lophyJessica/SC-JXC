@@ -19,3 +19,6 @@ yarn-error.log*
 .idea/
 *.swp
 *.swo
+
+# 大文件不进仓库（现场用的视频单独存放）
+*.mp4
